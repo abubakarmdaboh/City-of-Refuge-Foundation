@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Donate to City of Refuge Foundation - Support our mission to spread hope and transform lives">
+    <title>Donate - City of Refuge Foundation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-icon"></span>
+                    <span class="logo-text">City of Refuge Foundation</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="stories.html">Stories</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="donate.html" class="btn-donate-nav active">Donate</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Make a Difference</h1>
+            <p>Your donation transforms lives and spreads hope to those in need</p>
+        </div>
+    </section>
+
+    <!-- Donation Impact -->
+    <section class="donation-impact">
+        <div class="container">
+            <div class="impact-content">
+                <h2>Your Donation Makes an Impact</h2>
+                <div class="impact-grid">
+                    <div class="impact-item">
+                        <div class="impact-amount">$25</div>
+                        <p>Provides a week of nutritious meals for a family</p>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-amount">$50</div>
+                        <p>Supports a child's education for a month</p>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-amount">$100</div>
+                        <p>Funds a health consultation and follow-up care</p>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-amount">$250</div>
+                        <p>Provides emergency housing assistance for a family</p>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-amount">$500</div>
+                        <p>Supports a scholarship for a student in need</p>
+                    </div>
+                    <div class="impact-item">
+                        <div class="impact-amount">$1,000</div>
+                        <p>Transforms a family's future through comprehensive support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Form -->
+    <section class="donation-form-section">
+        <div class="container">
+            <div class="donation-wrapper">
+                <div class="donation-info">
+                    <h2>Why Your Donation Matters</h2>
+                    <p>Every contribution, no matter the size, directly supports our programs and services. We are committed to transparency and ensuring that your donation goes where it's needed most.</p>
+                    <div class="donation-features">
+                        <div class="feature-item">
+                            <span class="feature-icon"><span class="icon icon-donate-gift icon-small"></span></span>
+                            <div>
+                                <h4>100% Transparent</h4>
+                                <p>We publish annual reports showing exactly how funds are used</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon"><span class="icon icon-donate-recurring icon-small"></span></span>
+                            <div>
+                                <h4>Tax Deductible</h4>
+                                <p>All donations are tax-deductible to the extent allowed by law</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon"><span class="icon icon-donate-tribute icon-small"></span></span>
+                            <div>
+                                <h4>Secure & Safe</h4>
+                                <p>Your payment information is encrypted and secure</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon"><span class="icon icon-donate-corporate icon-small"></span></span>
+                            <div>
+                                <h4>Direct Impact</h4>
+                                <p>85% of funds go directly to programs and services</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="donation-methods">
+                        <h3>Other Ways to Give</h3>
+                        <ul>
+                            <li>Monthly recurring donations</li>
+                            <li>In-kind donations (food, clothing, supplies)</li>
+                            <li>Corporate matching programs</li>
+                            <li>Legacy giving and planned donations</li>
+                            <li>Donate in honor or memory of someone</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="donation-form-container">
+                    <form class="donation-form" id="donation-form">
+                        <h2>Donate Now</h2>
+                        
+                        <!-- Amount Selection -->
+                        <div class="form-group">
+                            <label>Select Amount</label>
+                            <div class="amount-buttons">
+                                <button type="button" class="amount-btn" data-amount="25">$25</button>
+                                <button type="button" class="amount-btn" data-amount="50">$50</button>
+                                <button type="button" class="amount-btn active" data-amount="100">$100</button>
+                                <button type="button" class="amount-btn" data-amount="250">$250</button>
+                                <button type="button" class="amount-btn" data-amount="500">$500</button>
+                                <button type="button" class="amount-btn" data-amount="1000">$1,000</button>
+                            </div>
+                            <div class="custom-amount">
+                                <label for="custom-amount">Or enter custom amount</label>
+                                <input type="number" id="custom-amount" name="amount" min="1" placeholder="Enter amount" value="100">
+                            </div>
+                        </div>
+
+                        <!-- Frequency -->
+                        <div class="form-group">
+                            <label>Donation Frequency</label>
+                            <div class="frequency-buttons">
+                                <button type="button" class="frequency-btn active" data-frequency="one-time">One-Time</button>
+                                <button type="button" class="frequency-btn" data-frequency="monthly">Monthly</button>
+                                <button type="button" class="frequency-btn" data-frequency="yearly">Yearly</button>
+                            </div>
+                            <input type="hidden" id="frequency" name="frequency" value="one-time">
+                        </div>
+
+                        <!-- Designate to Program -->
+                        <div class="form-group">
+                            <label for="designation">Designate to Program (Optional)</label>
+                            <select id="designation" name="designation">
+                                <option value="">General Fund - Where Most Needed</option>
+                                <option value="food">Food Security Program</option>
+                                <option value="education">Education Support Program</option>
+                                <option value="healthcare">Healthcare Access Program</option>
+                                <option value="housing">Shelter & Housing Program</option>
+                                <option value="spiritual">Spiritual Guidance Program</option>
+                                <option value="family">Family Support Program</option>
+                            </select>
+                        </div>
+
+                        <!-- Donor Information -->
+                        <h3>Donor Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="first-name">First Name *</label>
+                                <input type="text" id="first-name" name="first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="last-name">Last Name *</label>
+                                <input type="text" id="last-name" name="last-name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="address">Address</label>
+                            <input type="text" id="address" name="address">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" name="city">
+                            </div>
+                            <div class="form-group">
+                                <label for="state">State</label>
+                                <input type="text" id="state" name="state">
+                            </div>
+                            <div class="form-group">
+                                <label for="zip">ZIP Code</label>
+                                <input type="text" id="zip" name="zip">
+                            </div>
+                        </div>
+
+                        <!-- Payment Information -->
+                        <h3>Payment Information</h3>
+                        <div class="form-group">
+                            <label for="card-number">Card Number *</label>
+                            <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry">Expiry Date *</label>
+                                <input type="text" id="expiry" name="expiry" placeholder="MM/YY" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV *</label>
+                                <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="card-name">Name on Card *</label>
+                            <input type="text" id="card-name" name="card-name" required>
+                        </div>
+
+                        <!-- Checkbox Options -->
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="anonymous" id="anonymous">
+                                <span>Make this donation anonymous</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter" id="newsletter" checked>
+                                <span>Subscribe to our newsletter for updates on our impact</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="honor" id="honor">
+                                <span>This donation is in honor or memory of someone</span>
+                            </label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-large btn-block">Complete Donation</button>
+                        <p class="form-footer">Your donation is secure and encrypted. All transactions are processed safely.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon"></span>
+                        <span class="logo-text">City of Refuge Foundation</span>
+                    </div>
+                    <p>Spreading hope, building resilience, restoring dignity, transforming lives through faith and compassion.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><span class="icon icon-social icon-facebook"></span></a>
+                        <a href="#" aria-label="Twitter" target="_blank" rel="noopener noreferrer"><span class="icon icon-social icon-twitter"></span></a>
+                        <a href="#" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><span class="icon icon-social icon-instagram"></span></a>
+                        <a href="#" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><span class="icon icon-social icon-youtube"></span></a>
+                        <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><span class="icon icon-social icon-linkedin"></span></a>
+                        <a href="https://wa.me/23279444903" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><span class="icon icon-social icon-whatsapp"></span></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Our Programs</a></li>
+                        <li><a href="stories.html">Success Stories</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="contact.html">Volunteer</a></li>
+                        <li><a href="contact.html">Partner With Us</a></li>
+                        <li><a href="stories.html">Share Your Story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                        <ul class="contact-info">
+                        <li><span class="icon icon-email icon-small"></span> info@hopeandlight.org</li>
+                        <li><span class="icon icon-phone icon-small"></span> <a href="tel:+23279444903">+23279444903</a> <a href="https://wa.me/23279444903" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat"><span class="icon icon-social icon-whatsapp"></span> WhatsApp</a></li>
+                        <li><span class="icon icon-location icon-small"></span> Bo City, Sierra Leone, West Africa</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 City of Refuge Foundation. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

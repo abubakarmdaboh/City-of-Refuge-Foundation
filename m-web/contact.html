@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact City of Refuge Foundation - Get in touch, volunteer, or partner with us">
+    <title>Contact Us - City of Refuge Foundation</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <span class="logo-icon"></span>
+                    <span class="logo-text">City of Refuge Foundation</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="programs.html">Programs</a></li>
+                    <li><a href="stories.html">Stories</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="donate.html" class="btn-donate-nav">Donate</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Get in touch, volunteer, or partner with us</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info-sidebar">
+                    <h2>Get In Touch</h2>
+                    <p>Whether you're interested in volunteering, partnering with us, or have questions about our programs, we're here to help.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><span class="icon icon-email icon-small"></span></div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@hopeandlight.org</p>
+                                <p>volunteer@hopeandlight.org</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><span class="icon icon-phone icon-small"></span></div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+23279444903">+23279444903</a> — <a href="https://wa.me/23279444903" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat">WhatsApp</a></p>
+                                <p>Monday - Friday: 9am - 5pm</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><span class="icon icon-location icon-small"></span></div>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Bo City, Sierra Leone, West Africa</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><span class="icon icon-clock icon-small"></span></div>
+                            <div>
+                                <h4>Office Hours</h4>
+                                <p>Monday - Friday: 9:00 AM - 5:00 PM<br>Saturday: 10:00 AM - 2:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-section">
+                        <h3>Follow Us</h3>
+                        <div class="social-links">
+                                <a href="#" aria-label="Facebook"><span class="icon icon-social icon-facebook"></span> Facebook</a>
+                                <a href="#" aria-label="Twitter"><span class="icon icon-social icon-twitter"></span> Twitter</a>
+                                <a href="#" aria-label="Instagram"><span class="icon icon-social icon-instagram"></span> Instagram</a>
+                                <a href="#" aria-label="YouTube"><span class="icon icon-social icon-youtube"></span> YouTube</a>
+                            </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <form class="contact-form" id="contact-form">
+                        <h2>Send Us a Message</h2>
+                        
+                        <div class="form-group">
+                            <label for="inquiry-type">What can we help you with? *</label>
+                            <select id="inquiry-type" name="inquiry-type" required>
+                                <option value="">Select an option</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="volunteer">Volunteer Opportunities</option>
+                                <option value="partnership">Partnership Opportunities</option>
+                                <option value="donation">Donation Questions</option>
+                                <option value="program">Program Information</option>
+                                <option value="media">Media Inquiry</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-first-name">First Name *</label>
+                                <input type="text" id="contact-first-name" name="first-name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-last-name">Last Name *</label>
+                                <input type="text" id="contact-last-name" name="last-name" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-email">Email Address *</label>
+                                <input type="email" id="contact-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Phone Number</label>
+                                <input type="tel" id="contact-phone" name="phone">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-organization">Organization (if applicable)</label>
+                            <input type="text" id="contact-organization" name="organization">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject">Subject *</label>
+                            <input type="text" id="contact-subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter-signup" id="newsletter-signup">
+                                <span>Subscribe to our newsletter for updates and stories</span>
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-large btn-block">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Section -->
+    <section class="volunteer-cta">
+        <div class="container">
+            <div class="volunteer-content">
+                <h2>Become a Volunteer</h2>
+                <p>Join our team of dedicated volunteers who are making a real difference in communities. Whether you have a few hours a week or can commit to a regular schedule, your time and talents are valuable to us.</p>
+                <div class="volunteer-options">
+                    <div class="volunteer-option">
+                        <h4>Regular Volunteers</h4>
+                        <p>Commit to regular service in one of our programs</p>
+                    </div>
+                    <div class="volunteer-option">
+                        <h4>Event Volunteers</h4>
+                        <p>Help with special events and community activities</p>
+                    </div>
+                    <div class="volunteer-option">
+                        <h4>Skills-Based</h4>
+                        <p>Share your professional skills (legal, medical, IT, etc.)</p>
+                    </div>
+                </div>
+                <a href="#contact-form" class="btn btn-primary btn-large">Get Started</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Visit Our Office</h2>
+            <div class="map-placeholder">
+                <p><span class="icon icon-location icon-small"></span> Bo City, Sierra Leone, West Africa</p>
+                <p>Map integration can be added here (Google Maps, etc.)</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon"></span>
+                        <span class="logo-text">City of Refuge Foundation</span>
+                    </div>
+                    <p>Spreading hope, building resilience, restoring dignity, transforming lives through faith and compassion.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><span class="icon icon-social icon-facebook"></span></a>
+                        <a href="#" aria-label="Twitter"><span class="icon icon-social icon-twitter"></span></a>
+                        <a href="#" aria-label="Instagram"><span class="icon icon-social icon-instagram"></span></a>
+                        <a href="#" aria-label="YouTube"><span class="icon icon-social icon-youtube"></span></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="programs.html">Our Programs</a></li>
+                        <li><a href="stories.html">Success Stories</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Get Involved</h4>
+                    <ul>
+                        <li><a href="donate.html">Donate</a></li>
+                        <li><a href="contact.html">Volunteer</a></li>
+                        <li><a href="contact.html">Partner With Us</a></li>
+                        <li><a href="stories.html">Share Your Story</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                        <ul class="contact-info">
+                        <li><span class="icon icon-email icon-small"></span> info@hopeandlight.org</li>
+                        <li><span class="icon icon-phone icon-small"></span> <a href="tel:+23279444903">+23279444903</a> <a href="https://wa.me/23279444903" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Chat"><span class="icon icon-social icon-whatsapp"></span> WhatsApp</a></li>
+                        <li><span class="icon icon-location icon-small"></span> Bo City, Sierra Leone, West Africa</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 City of Refuge Foundation. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
